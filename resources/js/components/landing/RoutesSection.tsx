@@ -13,7 +13,7 @@ const lines: Line[] = [
     {
         id: 'all',
         label: 'All line',
-        image: '/landing/route-section/all-line-system-map.jpg',
+        image: '/landing/route-section/Pune_Metro_System_Map_web.png',
         imageAlt: 'Pune Metro Line 3 Full Network Map',
     },
     // Line 3 tab hidden for now
