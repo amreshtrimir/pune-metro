@@ -17,10 +17,7 @@ const csrPolicySections = [
     },
     {
         title: 'Annual Return for Financial Year 2025-26',
-        content: [
-            'The Annual Return of PITCMRL for the financial year 1 April 2025 to 31 March 2026, filed in Form MGT-7 under Section 92 of the Companies Act, 2013.',
-            'Download the Annual Return below.',
-        ],
+        content: [],
         pdfHref: '/documents/annual-return-fy-2025-26.pdf',
         pdfLabel: 'Download Annual Return FY 2025-26 PDF',
     },
