@@ -16,6 +16,15 @@ const csrPolicySections = [
         pdfLabel: 'Download CSR Policy PDF',
     },
     {
+        title: 'Annual Return for Financial Year 2025-26',
+        content: [
+            'The Annual Return of PITCMRL for the financial year 1 April 2025 to 31 March 2026, filed in Form MGT-7 under Section 92 of the Companies Act, 2013.',
+            'Download the Annual Return below.',
+        ],
+        pdfHref: '/documents/annual-return-fy-2025-26.pdf',
+        pdfLabel: 'Download Annual Return FY 2025-26 PDF',
+    },
+    {
         title: 'Vigil Mechanism Policy',
         content: [
             'PITCMRL believes in fostering a culture of transparency, integrity and ethical conduct. The Vigil Mechanism Policy provides a safe and confidential channel for employees, directors, business associates and other stakeholders to report genuine concerns about unethical behaviour, fraud or violations of company policy, without fear of retaliation or victimisation. The policy is overseen by an Ethics Counsellor appointed by the Board of Directors and was last amended on February 11, 2025.',

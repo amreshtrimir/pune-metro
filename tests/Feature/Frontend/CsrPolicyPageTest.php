@@ -7,3 +7,7 @@ test('csr policy page renders successfully', function (): void {
             ->component('frontend/legal/csr-policy')
         );
 });
+
+test('annual return pdf linked on the csr policy page exists', function (): void {
+    expect(public_path('documents/annual-return-fy-2025-26.pdf'))->toBeFile();
+});
