@@ -10,16 +10,16 @@ const csrPolicyContent = [
 
 const csrPolicySections = [
     {
-        title: 'Corporate Social Responsibility Policy',
-        content: csrPolicyContent,
-        pdfHref: '/documents/csr-policy.pdf',
-        pdfLabel: 'Download CSR Policy PDF',
-    },
-    {
         title: 'Annual Return for Financial Year 2025-26',
         content: [],
         pdfHref: '/documents/annual-return-fy-2025-26.pdf',
         pdfLabel: 'Download Annual Return FY 2025-26 PDF',
+    },
+    {
+        title: 'Corporate Social Responsibility Policy',
+        content: csrPolicyContent,
+        pdfHref: '/documents/csr-policy.pdf',
+        pdfLabel: 'Download CSR Policy PDF',
     },
     {
         title: 'Vigil Mechanism Policy',
